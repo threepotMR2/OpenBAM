@@ -9,7 +9,10 @@ Inner = AUDI TT ROADSTER 1.8T 225bhp INNER DRIVESHAFT CV JOINT NEW 99>ON
 But it is highly recommended to fit far better quality CV joints!
 
 Quality inner CV's that fit the VAG end which are compatiblle with the J&R fitment is:-
+
 SKF = VKJA 8226
+
 GKN/Lorobo =  304558
+
 VAG OEM = 7L0501331 or 7L0598103X or 7L0598103
 
