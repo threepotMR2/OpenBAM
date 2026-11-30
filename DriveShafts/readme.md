@@ -16,3 +16,12 @@ GKN/Lobro =  304558
 
 VAG OEM = 7L0501331 or 7L0598103X or 7L0598103
 
+
+
+Outer CV's for the Toyota Hub ends:-
+
+SKF = VKJA 3749
+
+GKN / LÖBRO 305299
+
+FAG 771 0479 30
