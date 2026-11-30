@@ -12,7 +12,7 @@ Quality inner CV's that fit the VAG end which are compatiblle with the J&R fitme
 
 SKF = VKJA 8226
 
-GKN/Lorobo =  304558
+GKN/Lobro =  304558
 
 VAG OEM = 7L0501331 or 7L0598103X or 7L0598103
 
